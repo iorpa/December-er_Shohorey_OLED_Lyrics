@@ -1,10 +1,10 @@
-# December E Shohore – Bangla OLED Lyrics Display
+# December'er Shohorey – Bangla OLED Lyrics Display
 
 A small Arduino project that displays Bangla song lyrics on a 128×64 OLED screen using pre-rendered bitmap images.
 
 ## 🎵 Project Overview
 
-This project displays the lyrics of **“December E Shohore”** on an SH1106 OLED display. Each lyric slide is stored as a bitmap and shown sequentially using an Arduino Uno.
+This project displays the lyrics of **“December'er Shohorey”** on an SH1106 OLED display. Each lyric slide is stored as a bitmap and shown sequentially using an Arduino Uno.
 
 ## 🛠️ Hardware Components
 
