@@ -30,7 +30,7 @@ This project displays the lyrics of **“December E Shohore”** on an SH1106 OL
 
 ### Wiring Diagram
 
-![OLED Wiring Diagram](OLED Wiring Diagram.png)
+![OLED Wiring Diagram](<OLED Wiring Diagram.png>)
 
 ## 📚 Arduino Libraries
 
